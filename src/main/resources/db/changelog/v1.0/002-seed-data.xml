@@ -1,0 +1,1413 @@
+﻿<?xml version="1.1" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <changeSet id="seed-001-users" author="eduhab">
+        <insert tableName="users">
+            <column name="id" valueNumeric="1"/>
+            <column name="email" value="ivanov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РРІР°РЅ"/>
+            <column name="last_name" value="РРІР°РЅРѕРІ"/>
+            <column name="patronymic" value="РџРµС‚СЂРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-11-11"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="2"/>
+            <column name="email" value="petrova@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РњР°СЂРёСЏ"/>
+            <column name="last_name" value="РџРµС‚СЂРѕРІР°"/>
+            <column name="patronymic" value="РЎРµСЂРіРµРµРІРЅР°"/>
+            <column name="phone_number" value="+7(999)222-22-22"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="3"/>
+            <column name="email" value="sidorov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РђР»РµРєСЃРµР№"/>
+            <column name="last_name" value="РЎРёРґРѕСЂРѕРІ"/>
+            <column name="patronymic" value="РќРёРєРѕР»Р°РµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)333-33-33"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="4"/>
+            <column name="email" value="smirnova@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р•Р»РµРЅР°"/>
+            <column name="last_name" value="РЎРјРёСЂРЅРѕРІР°"/>
+            <column name="patronymic" value="РђРЅРґСЂРµРµРІРЅР°"/>
+            <column name="phone_number" value="+7(999)444-44-44"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="5"/>
+            <column name="email" value="popov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р”РјРёС‚СЂРёР№"/>
+            <column name="last_name" value="РџРѕРїРѕРІ"/>
+            <column name="patronymic" value="Р’Р»Р°РґРёРјРёСЂРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)555-55-55"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="6"/>
+            <column name="email" value="volkov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РђРЅРЅР°"/>
+            <column name="last_name" value="Р’РѕР»РєРѕРІР°"/>
+            <column name="patronymic" value="РРіРѕСЂРµРІРЅР°"/>
+            <column name="phone_number" value="+7(999)666-66-66"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="7"/>
+            <column name="email" value="kozlov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РЎРµСЂРіРµР№"/>
+            <column name="last_name" value="РљРѕР·Р»РѕРІ"/>
+            <column name="patronymic" value="РђР»РµРєСЃРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)777-77-77"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="8"/>
+            <column name="email" value="mikhailov@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РќР°С‚Р°Р»СЊСЏ"/>
+            <column name="last_name" value="РњРёС…Р°Р№Р»РѕРІР°"/>
+            <column name="patronymic" value="Р’РёРєС‚РѕСЂРѕРІРЅР°"/>
+            <column name="phone_number" value="+7(999)888-88-88"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="9"/>
+            <column name="email" value="novikova@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РћР»СЊРіР°"/>
+            <column name="last_name" value="РќРѕРІРёРєРѕРІР°"/>
+            <column name="patronymic" value="Р”РјРёС‚СЂРёРµРІРЅР°"/>
+            <column name="phone_number" value="+7(999)999-99-99"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="10"/>
+            <column name="email" value="morozova@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РўР°С‚СЊСЏРЅР°"/>
+            <column name="last_name" value="РњРѕСЂРѕР·РѕРІР°"/>
+            <column name="patronymic" value="РђР»РµРєСЃР°РЅРґСЂРѕРІРЅР°"/>
+            <column name="phone_number" value="+7(999)000-00-00"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="11"/>
+            <column name="email" value="zaytsev@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РђРЅРґСЂРµР№"/>
+            <column name="last_name" value="Р—Р°Р№С†РµРІ"/>
+            <column name="patronymic" value="РџР°РІР»РѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)010-10-10"/>
+            <column name="role" value="TEACHER"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+
+        <insert tableName="users">
+            <column name="id" valueNumeric="20"/>
+            <column name="email" value="student1@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РђР»РµРєСЃР°РЅРґСЂ"/>
+            <column name="last_name" value="Р‘РµР»РѕРІ"/>
+            <column name="patronymic" value="РђРЅРґСЂРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-01"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="21"/>
+            <column name="email" value="student2@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р’Р»Р°РґРёСЃР»Р°РІ"/>
+            <column name="last_name" value="Р’Р°СЃРёР»СЊРµРІ"/>
+            <column name="patronymic" value="РћР»РµРіРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-02"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="22"/>
+            <column name="email" value="student3@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р“Р»РµР±"/>
+            <column name="last_name" value="Р“СЂРѕРјРѕРІ"/>
+            <column name="patronymic" value="Р”РµРЅРёСЃРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-03"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="23"/>
+            <column name="email" value="student4@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р”Р°РЅРёРёР»"/>
+            <column name="last_name" value="Р”Р°РІС‹РґРѕРІ"/>
+            <column name="patronymic" value="РњР°РєСЃРёРјРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-04"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="24"/>
+            <column name="email" value="student5@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р•РіРѕСЂ"/>
+            <column name="last_name" value="Р•РіРѕСЂРѕРІ"/>
+            <column name="patronymic" value="РЎРµСЂРіРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-05"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="25"/>
+            <column name="email" value="student6@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р—Р°С…Р°СЂ"/>
+            <column name="last_name" value="Р—Р°Р№С†РµРІ"/>
+            <column name="patronymic" value="РРІР°РЅРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-06"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="26"/>
+            <column name="email" value="student7@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РР»СЊСЏ"/>
+            <column name="last_name" value="РР»СЊРёРЅ"/>
+            <column name="patronymic" value="РђР»РµРєСЃРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-07"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="27"/>
+            <column name="email" value="student8@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РљРёСЂРёР»Р»"/>
+            <column name="last_name" value="РљСЂС‹Р»РѕРІ"/>
+            <column name="patronymic" value="Р”РјРёС‚СЂРёРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-08"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="28"/>
+            <column name="email" value="student9@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РњР°РєСЃРёРј"/>
+            <column name="last_name" value="РњРµРґРІРµРґРµРІ"/>
+            <column name="patronymic" value="РџР°РІР»РѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-09"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="29"/>
+            <column name="email" value="student10@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РќРёРєРёС‚Р°"/>
+            <column name="last_name" value="РќРёРєРёС‚РёРЅ"/>
+            <column name="patronymic" value="Р РѕРјР°РЅРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-10"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="30"/>
+            <column name="email" value="student11@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РђСЂС‚С‘Рј"/>
+            <column name="last_name" value="РђСЂС‚РµРјСЊРµРІ"/>
+            <column name="patronymic" value="Р’Р»Р°РґРёСЃР»Р°РІРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-11"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="31"/>
+            <column name="email" value="student12@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РџР°РІРµР»"/>
+            <column name="last_name" value="РџР°РІР»РѕРІ"/>
+            <column name="patronymic" value="РђРЅРґСЂРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-12"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="32"/>
+            <column name="email" value="student13@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р РѕРјР°РЅ"/>
+            <column name="last_name" value="Р РѕРјР°РЅРѕРІ"/>
+            <column name="patronymic" value="РРіРѕСЂРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-13"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="33"/>
+            <column name="email" value="student14@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РўРёРјРѕС„РµР№"/>
+            <column name="last_name" value="РўРёРјРѕС„РµРµРІ"/>
+            <column name="patronymic" value="РЎРµСЂРіРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-14"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="34"/>
+            <column name="email" value="student15@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р¤С‘РґРѕСЂ"/>
+            <column name="last_name" value="Р¤С‘РґРѕСЂРѕРІ"/>
+            <column name="patronymic" value="РђР»РµРєСЃРµРµРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-15"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="35"/>
+            <column name="email" value="student16@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="Р®СЂРёР№"/>
+            <column name="last_name" value="Р®СЂСЊРµРІ"/>
+            <column name="patronymic" value="Р”РµРЅРёСЃРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-16"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="36"/>
+            <column name="email" value="student17@school.ru"/>
+            <column name="password_hash" value="123456"/>
+            <column name="first_name" value="РЇСЂРѕСЃР»Р°РІ"/>
+            <column name="last_name" value="РЇРєРѕРІР»РµРІ"/>
+            <column name="patronymic" value="Р’РёРєС‚РѕСЂРѕРІРёС‡"/>
+            <column name="phone_number" value="+7(999)111-00-17"/>
+            <column name="role" value="STUDENT"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="id" valueNumeric="40"/>
+            <column name="email" value="admin@school.ru"/>
+            <column name="password_hash" value="admin123"/>
+            <column name="first_name" value="РђРґРјРёРЅРёСЃС‚СЂР°С‚РѕСЂ"/>
+            <column name="last_name" value="РЎРёСЃС‚РµРјС‹"/>
+            <column name="role" value="ADMIN"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+            <column name="is_active" valueBoolean="true"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-002-groups" author="eduhab">
+        <insert tableName="student_groups">
+            <column name="id" valueNumeric="1"/>
+            <column name="code" value="7Рђ"/>
+            <column name="name" value="7 Рђ РєР»Р°СЃСЃ"/>
+            <column name="course_number" valueNumeric="7"/>
+            <column name="specialization" value="РћР±С‰РµРѕР±СЂР°Р·РѕРІР°С‚РµР»СЊРЅС‹Р№"/>
+            <column name="max_students" valueNumeric="30"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+        </insert>
+        <insert tableName="student_groups">
+            <column name="id" valueNumeric="2"/>
+            <column name="code" value="9Р‘"/>
+            <column name="name" value="9 Р‘ РєР»Р°СЃСЃ"/>
+            <column name="course_number" valueNumeric="9"/>
+            <column name="specialization" value="Р¤РёР·РёРєРѕ-РјР°С‚РµРјР°С‚РёС‡РµСЃРєРёР№"/>
+            <column name="max_students" valueNumeric="30"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+        </insert>
+        <insert tableName="student_groups">
+            <column name="id" valueNumeric="3"/>
+            <column name="code" value="11Рђ"/>
+            <column name="name" value="11 Рђ РєР»Р°СЃСЃ"/>
+            <column name="course_number" valueNumeric="11"/>
+            <column name="specialization" value="Р“СѓРјР°РЅРёС‚Р°СЂРЅС‹Р№"/>
+            <column name="max_students" valueNumeric="30"/>
+            <column name="created_at" valueDate="2024-09-01T00:00:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-003-subjects" author="eduhab">
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="1"/>
+            <column name="code" value="ALG"/>
+            <column name="name" value="РђР»РіРµР±СЂР°"/>
+            <column name="total_hours" valueNumeric="102"/>
+            <column name="is_exam" valueBoolean="true"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="2"/>
+            <column name="code" value="GEO"/>
+            <column name="name" value="Р“РµРѕРјРµС‚СЂРёСЏ"/>
+            <column name="total_hours" valueNumeric="68"/>
+            <column name="is_exam" valueBoolean="true"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="3"/>
+            <column name="code" value="RUS"/>
+            <column name="name" value="Р СѓСЃСЃРєРёР№ СЏР·С‹Рє"/>
+            <column name="total_hours" valueNumeric="136"/>
+            <column name="is_exam" valueBoolean="true"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="4"/>
+            <column name="code" value="LIT"/>
+            <column name="name" value="Р›РёС‚РµСЂР°С‚СѓСЂР°"/>
+            <column name="total_hours" valueNumeric="102"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="5"/>
+            <column name="code" value="PHY"/>
+            <column name="name" value="Р¤РёР·РёРєР°"/>
+            <column name="total_hours" valueNumeric="102"/>
+            <column name="is_exam" valueBoolean="true"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="6"/>
+            <column name="code" value="INF"/>
+            <column name="name" value="РРЅС„РѕСЂРјР°С‚РёРєР°"/>
+            <column name="total_hours" valueNumeric="68"/>
+            <column name="is_credit" valueBoolean="true"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="7"/>
+            <column name="code" value="ENG"/>
+            <column name="name" value="РђРЅРіР»РёР№СЃРєРёР№ СЏР·С‹Рє"/>
+            <column name="total_hours" valueNumeric="102"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="8"/>
+            <column name="code" value="CHEM"/>
+            <column name="name" value="РҐРёРјРёСЏ"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="9"/>
+            <column name="code" value="HIS"/>
+            <column name="name" value="РСЃС‚РѕСЂРёСЏ"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="10"/>
+            <column name="code" value="BIO"/>
+            <column name="name" value="Р‘РёРѕР»РѕРіРёСЏ"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="11"/>
+            <column name="code" value="SOC"/>
+            <column name="name" value="РћР±С‰РµСЃС‚РІРѕР·РЅР°РЅРёРµ"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="12"/>
+            <column name="code" value="GEOG"/>
+            <column name="name" value="Р“РµРѕРіСЂР°С„РёСЏ"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="13"/>
+            <column name="code" value="PE"/>
+            <column name="name" value="Р¤РёР·РєСѓР»СЊС‚СѓСЂР°"/>
+            <column name="total_hours" valueNumeric="68"/>
+        </insert>
+        <insert tableName="subjects">
+            <column name="id" valueNumeric="14"/>
+            <column name="code" value="OBZH"/>
+            <column name="name" value="РћР‘Р–"/>
+            <column name="total_hours" valueNumeric="34"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-004-teachers" author="eduhab">
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="1"/>
+            <column name="user_id" valueNumeric="1"/>
+            <column name="employee_id" value="TCH001"/>
+            <column name="department" value="РњР°С‚РµРјР°С‚РёРєР°"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="2"/>
+            <column name="user_id" valueNumeric="2"/>
+            <column name="employee_id" value="TCH002"/>
+            <column name="department" value="РњР°С‚РµРјР°С‚РёРєР°"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="3"/>
+            <column name="user_id" valueNumeric="3"/>
+            <column name="employee_id" value="TCH003"/>
+            <column name="department" value="Р СѓСЃСЃРєРёР№ СЏР·С‹Рє Рё Р»РёС‚РµСЂР°С‚СѓСЂР°"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="4"/>
+            <column name="user_id" valueNumeric="4"/>
+            <column name="employee_id" value="TCH004"/>
+            <column name="department" value="Р¤РёР·РёРєР°"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="5"/>
+            <column name="user_id" valueNumeric="5"/>
+            <column name="employee_id" value="TCH005"/>
+            <column name="department" value="РРЅС„РѕСЂРјР°С‚РёРєР°"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="6"/>
+            <column name="user_id" valueNumeric="6"/>
+            <column name="employee_id" value="TCH006"/>
+            <column name="department" value="РђРЅРіР»РёР№СЃРєРёР№ СЏР·С‹Рє"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="7"/>
+            <column name="user_id" valueNumeric="7"/>
+            <column name="employee_id" value="TCH007"/>
+            <column name="department" value="РҐРёРјРёСЏ"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="8"/>
+            <column name="user_id" valueNumeric="8"/>
+            <column name="employee_id" value="TCH008"/>
+            <column name="department" value="РСЃС‚РѕСЂРёСЏ"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="9"/>
+            <column name="user_id" valueNumeric="9"/>
+            <column name="employee_id" value="TCH009"/>
+            <column name="department" value="Р‘РёРѕР»РѕРіРёСЏ"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="10"/>
+            <column name="user_id" valueNumeric="10"/>
+            <column name="employee_id" value="TCH010"/>
+            <column name="department" value="Р“РµРѕРіСЂР°С„РёСЏ"/>
+        </insert>
+        <insert tableName="teachers">
+            <column name="id" valueNumeric="11"/>
+            <column name="user_id" valueNumeric="11"/>
+            <column name="employee_id" value="TCH011"/>
+            <column name="department" value="Р¤РёР·РєСѓР»СЊС‚СѓСЂР° Рё РћР‘Р–"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-005-students" author="eduhab">
+        <insert tableName="students">
+            <column name="id" valueNumeric="1"/>
+            <column name="user_id" valueNumeric="20"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU001"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="2"/>
+            <column name="user_id" valueNumeric="21"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU002"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="3"/>
+            <column name="user_id" valueNumeric="22"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU003"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="4"/>
+            <column name="user_id" valueNumeric="23"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU004"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="5"/>
+            <column name="user_id" valueNumeric="24"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU005"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="6"/>
+            <column name="user_id" valueNumeric="25"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU006"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="7"/>
+            <column name="user_id" valueNumeric="26"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU007"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="8"/>
+            <column name="user_id" valueNumeric="27"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU008"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="9"/>
+            <column name="user_id" valueNumeric="28"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU009"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="10"/>
+            <column name="user_id" valueNumeric="29"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU010"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="11"/>
+            <column name="user_id" valueNumeric="30"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU011"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="12"/>
+            <column name="user_id" valueNumeric="31"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU012"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="13"/>
+            <column name="user_id" valueNumeric="32"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU013"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="14"/>
+            <column name="user_id" valueNumeric="33"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU014"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="15"/>
+            <column name="user_id" valueNumeric="34"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU015"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="16"/>
+            <column name="user_id" valueNumeric="35"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU016"/>
+        </insert>
+        <insert tableName="students">
+            <column name="id" valueNumeric="17"/>
+            <column name="user_id" valueNumeric="36"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="enrollment_date" valueDate="2024-09-01"/>
+            <column name="student_id_number" value="STU017"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-006-lessons" author="eduhab">
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="1"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="2"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="105"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="3"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="7"/>
+            <column name="teacher_id" valueNumeric="6"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="301"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="4"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="13"/>
+            <column name="teacher_id" valueNumeric="11"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="11:25:00"/>
+            <column name="end_time" value="12:10:00"/>
+            <column name="classroom" value="РЎРїРѕСЂС‚Р·Р°Р»"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="5"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="5"/>
+            <column name="teacher_id" valueNumeric="4"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="204"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="6"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="2"/>
+            <column name="teacher_id" valueNumeric="2"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="7"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="105"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="8"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="9"/>
+            <column name="teacher_id" valueNumeric="8"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="11:25:00"/>
+            <column name="end_time" value="12:10:00"/>
+            <column name="classroom" value="206"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="9"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="6"/>
+            <column name="teacher_id" valueNumeric="5"/>
+            <column name="day_of_week" valueNumeric="3"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="207"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="10"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="day_of_week" valueNumeric="3"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="11"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="10"/>
+            <column name="teacher_id" valueNumeric="9"/>
+            <column name="day_of_week" valueNumeric="3"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="205"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="12"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="5"/>
+            <column name="teacher_id" valueNumeric="4"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="204"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="13"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="14"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="6"/>
+            <column name="teacher_id" valueNumeric="5"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="207"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="15"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="7"/>
+            <column name="teacher_id" valueNumeric="6"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="11:25:00"/>
+            <column name="end_time" value="12:10:00"/>
+            <column name="classroom" value="301"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="16"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="2"/>
+            <column name="teacher_id" valueNumeric="2"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="17"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="8"/>
+            <column name="teacher_id" valueNumeric="7"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="208"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="18"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="105"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="19"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="11"/>
+            <column name="teacher_id" valueNumeric="8"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="11:25:00"/>
+            <column name="end_time" value="12:10:00"/>
+            <column name="classroom" value="206"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="20"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="105"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="21"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="9"/>
+            <column name="teacher_id" valueNumeric="8"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="206"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="22"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="7"/>
+            <column name="teacher_id" valueNumeric="6"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="301"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="23"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="11"/>
+            <column name="teacher_id" valueNumeric="8"/>
+            <column name="day_of_week" valueNumeric="1"/>
+            <column name="start_time" value="11:25:00"/>
+            <column name="end_time" value="12:10:00"/>
+            <column name="classroom" value="206"/>
+            <column name="lesson_type" value="SEMINAR"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="24"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="201"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="25"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="12"/>
+            <column name="teacher_id" valueNumeric="10"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="209"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="26"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="6"/>
+            <column name="teacher_id" valueNumeric="5"/>
+            <column name="day_of_week" valueNumeric="2"/>
+            <column name="start_time" value="10:25:00"/>
+            <column name="end_time" value="11:10:00"/>
+            <column name="classroom" value="207"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="27"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="10"/>
+            <column name="teacher_id" valueNumeric="9"/>
+            <column name="day_of_week" valueNumeric="3"/>
+            <column name="start_time" value="08:30:00"/>
+            <column name="end_time" value="09:15:00"/>
+            <column name="classroom" value="205"/>
+            <column name="lesson_type" value="LECTURE"/>
+        </insert>
+        <insert tableName="lessons">
+            <column name="id" valueNumeric="28"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="day_of_week" valueNumeric="3"/>
+            <column name="start_time" value="09:25:00"/>
+            <column name="end_time" value="10:10:00"/>
+            <column name="classroom" value="105"/>
+            <column name="lesson_type" value="PRACTICAL"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-007-grades" author="eduhab">
+        <insert tableName="grades">
+            <column name="id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="5"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="2"/>
+            <column name="student_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="4"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="3"/>
+            <column name="student_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="3"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="4"/>
+            <column name="student_id" valueNumeric="4"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="5"/>
+            <column name="grade_type" value="CONTROL"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="2"/>
+            <column name="created_at" valueDate="2024-09-20T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="5"/>
+            <column name="student_id" valueNumeric="5"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="4"/>
+            <column name="grade_type" value="CONTROL"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="2"/>
+            <column name="created_at" valueDate="2024-09-20T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="6"/>
+            <column name="student_id" valueNumeric="6"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="value" valueNumeric="3"/>
+            <column name="grade_type" value="CONTROL"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="weight" valueNumeric="2"/>
+            <column name="created_at" valueDate="2024-09-20T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="7"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="5"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="2"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-16T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="8"/>
+            <column name="student_id" valueNumeric="2"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="4"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="2"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-16T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="9"/>
+            <column name="student_id" valueNumeric="3"/>
+            <column name="subject_id" valueNumeric="3"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="3"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="2"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-16T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="10"/>
+            <column name="student_id" valueNumeric="9"/>
+            <column name="subject_id" valueNumeric="5"/>
+            <column name="teacher_id" valueNumeric="4"/>
+            <column name="value" valueNumeric="5"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="12"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="11"/>
+            <column name="student_id" valueNumeric="10"/>
+            <column name="subject_id" valueNumeric="5"/>
+            <column name="teacher_id" valueNumeric="4"/>
+            <column name="value" valueNumeric="4"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="12"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="12"/>
+            <column name="student_id" valueNumeric="15"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="5"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="20"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="13"/>
+            <column name="student_id" valueNumeric="16"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="4"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="20"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="grades">
+            <column name="id" valueNumeric="14"/>
+            <column name="student_id" valueNumeric="17"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="value" valueNumeric="3"/>
+            <column name="grade_type" value="CURRENT"/>
+            <column name="lesson_id" valueNumeric="20"/>
+            <column name="weight" valueNumeric="1"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-008-attendance" author="eduhab">
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="PRESENT"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="2"/>
+            <column name="student_id" valueNumeric="2"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="PRESENT"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="3"/>
+            <column name="student_id" valueNumeric="3"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="LATE"/>
+            <column name="comment" value="РћРїРѕР·РґР°Р» РЅР° 5 РјРёРЅСѓС‚"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="4"/>
+            <column name="student_id" valueNumeric="4"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="PRESENT"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="5"/>
+            <column name="student_id" valueNumeric="5"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="ABSENT"/>
+            <column name="comment" value="Р‘РѕР»РµРµС‚"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="6"/>
+            <column name="student_id" valueNumeric="6"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="PRESENT"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="7"/>
+            <column name="student_id" valueNumeric="7"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="PRESENT"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+        <insert tableName="attendance">
+            <column name="id" valueNumeric="8"/>
+            <column name="student_id" valueNumeric="8"/>
+            <column name="lesson_id" valueNumeric="1"/>
+            <column name="date" valueDate="2024-09-15"/>
+            <column name="status" value="EXCUSED_ABSENT"/>
+            <column name="comment" value="РЈС‡Р°СЃС‚РёРµ РІ СЃРѕСЂРµРІРЅРѕРІР°РЅРёСЏС…"/>
+            <column name="marked_at" valueDate="2024-09-15T00:00:00"/>
+            <column name="marked_by" valueNumeric="1"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-009-assignments" author="eduhab">
+        <insert tableName="assignments">
+            <column name="id" valueNumeric="1"/>
+            <column name="title" value="Р”РѕРјР°С€РЅРµРµ Р·Р°РґР°РЅРёРµ РїРѕ Р°Р»РіРµР±СЂРµ"/>
+            <column name="description" value="Р РµС€РёС‚СЊ Р·Р°РґР°С‡Рё в„–1-10 РЅР° СЃС‚СЂР°РЅРёС†Рµ 45 РёР· СѓС‡РµР±РЅРёРєР°"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="group_id" valueNumeric="1"/>
+            <column name="assigned_date" valueDate="2024-09-15"/>
+            <column name="due_date" valueDate="2024-09-22"/>
+            <column name="assignment_type" value="HOMEWORK"/>
+            <column name="max_points" valueNumeric="10"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+        <insert tableName="assignments">
+            <column name="id" valueNumeric="2"/>
+            <column name="title" value="РџРѕРґРіРѕС‚РѕРІРєР° Рє РєРѕРЅС‚СЂРѕР»СЊРЅРѕР№ СЂР°Р±РѕС‚Рµ"/>
+            <column name="description" value="РџРѕРІС‚РѕСЂРёС‚СЊ С‚РµРјС‹: РєРІР°РґСЂР°С‚РЅС‹Рµ СѓСЂР°РІРЅРµРЅРёСЏ, С‚РµРѕСЂРµРјР° Р’РёРµС‚Р°"/>
+            <column name="subject_id" valueNumeric="1"/>
+            <column name="teacher_id" valueNumeric="1"/>
+            <column name="group_id" valueNumeric="2"/>
+            <column name="assigned_date" valueDate="2024-09-16"/>
+            <column name="due_date" valueDate="2024-09-23"/>
+            <column name="assignment_type" value="PREPARATION"/>
+            <column name="max_points" valueNumeric="0"/>
+            <column name="created_at" valueDate="2024-09-16T00:00:00"/>
+        </insert>
+        <insert tableName="assignments">
+            <column name="id" valueNumeric="3"/>
+            <column name="title" value="РЎРѕС‡РёРЅРµРЅРёРµ РїРѕ Р»РёС‚РµСЂР°С‚СѓСЂРµ"/>
+            <column name="description" value="РќР°РїРёСЃР°С‚СЊ СЃРѕС‡РёРЅРµРЅРёРµ РЅР° С‚РµРјСѓ 'РћР±СЂР°Р· Р•РІРіРµРЅРёСЏ РћРЅРµРіРёРЅР°'"/>
+            <column name="subject_id" valueNumeric="4"/>
+            <column name="teacher_id" valueNumeric="3"/>
+            <column name="group_id" valueNumeric="3"/>
+            <column name="assigned_date" valueDate="2024-09-15"/>
+            <column name="due_date" valueDate="2024-09-29"/>
+            <column name="assignment_type" value="ESSAY"/>
+            <column name="max_points" valueNumeric="20"/>
+            <column name="created_at" valueDate="2024-09-15T00:00:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-010-homework-completions" author="eduhab">
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="1"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="status" value="COMPLETED"/>
+            <column name="submitted_at" valueDate="2024-09-21T00:00:00"/>
+            <column name="received_points" valueNumeric="10"/>
+        </insert>
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="2"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="2"/>
+            <column name="status" value="SUBMITTED"/>
+            <column name="submitted_at" valueDate="2024-09-22T00:00:00"/>
+        </insert>
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="3"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="3"/>
+            <column name="status" value="IN_PROGRESS"/>
+        </insert>
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="4"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="4"/>
+            <column name="status" value="NOT_STARTED"/>
+        </insert>
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="5"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="5"/>
+            <column name="status" value="COMPLETED"/>
+            <column name="received_points" valueNumeric="8"/>
+        </insert>
+        <insert tableName="homework_completions">
+            <column name="id" valueNumeric="6"/>
+            <column name="assignment_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="6"/>
+            <column name="status" value="SUBMITTED"/>
+            <column name="submitted_at" valueDate="2024-09-22T00:00:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-011-notifications" author="eduhab">
+        <insert tableName="notifications">
+            <column name="id" valueNumeric="1"/>
+            <column name="user_id" valueNumeric="20"/>
+            <column name="title" value="РќРѕРІР°СЏ РѕС†РµРЅРєР°"/>
+            <column name="message" value="Р’С‹ РїРѕР»СѓС‡РёР»Рё РѕС†РµРЅРєСѓ 5 РїРѕ РђР»РіРµР±СЂРµ"/>
+            <column name="notification_type" value="NEW_GRADE"/>
+            <column name="created_at" valueDate="2024-09-15T12:00:00"/>
+        </insert>
+        <insert tableName="notifications">
+            <column name="id" valueNumeric="2"/>
+            <column name="user_id" valueNumeric="20"/>
+            <column name="title" value="Р”РѕРјР°С€РЅРµРµ Р·Р°РґР°РЅРёРµ"/>
+            <column name="message" value="Р”РѕР±Р°РІР»РµРЅРѕ РЅРѕРІРѕРµ Р·Р°РґР°РЅРёРµ РїРѕ РђР»РіРµР±СЂРµ"/>
+            <column name="notification_type" value="NEW_HOMEWORK"/>
+            <column name="created_at" valueDate="2024-09-15T14:00:00"/>
+        </insert>
+        <insert tableName="notifications">
+            <column name="id" valueNumeric="3"/>
+            <column name="user_id" valueNumeric="20"/>
+            <column name="title" value="РћР±СЉСЏРІР»РµРЅРёРµ"/>
+            <column name="message" value="Р’ РїСЏС‚РЅРёС†Сѓ СЃРѕСЃС‚РѕРёС‚СЃСЏ СЂРѕРґРёС‚РµР»СЊСЃРєРѕРµ СЃРѕР±СЂР°РЅРёРµ"/>
+            <column name="notification_type" value="ANNOUNCEMENT"/>
+            <column name="created_at" valueDate="2024-09-16T10:00:00"/>
+        </insert>
+        <insert tableName="notifications">
+            <column name="id" valueNumeric="4"/>
+            <column name="user_id" valueNumeric="21"/>
+            <column name="title" value="РќРѕРІР°СЏ РѕС†РµРЅРєР°"/>
+            <column name="message" value="Р’С‹ РїРѕР»СѓС‡РёР»Рё РѕС†РµРЅРєСѓ 4 РїРѕ РђР»РіРµР±СЂРµ"/>
+            <column name="notification_type" value="NEW_GRADE"/>
+            <column name="created_at" valueDate="2024-09-15T12:00:00"/>
+        </insert>
+        <insert tableName="notifications">
+            <column name="id" valueNumeric="5"/>
+            <column name="user_id" valueNumeric="22"/>
+            <column name="title" value="РќРѕРІР°СЏ РѕС†РµРЅРєР°"/>
+            <column name="message" value="Р’С‹ РїРѕР»СѓС‡РёР»Рё РѕС†РµРЅРєСѓ 3 РїРѕ РђР»РіРµР±СЂРµ"/>
+            <column name="notification_type" value="NEW_GRADE"/>
+            <column name="created_at" valueDate="2024-09-15T12:00:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-012-announcements" author="eduhab">
+        <insert tableName="announcements">
+            <column name="id" valueNumeric="1"/>
+            <column name="title" value="Р РѕРґРёС‚РµР»СЊСЃРєРѕРµ СЃРѕР±СЂР°РЅРёРµ"/>
+            <column name="content" value="РЈРІР°Р¶Р°РµРјС‹Рµ СЂРѕРґРёС‚РµР»Рё! РџСЂРёРіР»Р°С€Р°РµРј РІР°СЃ РЅР° СЂРѕРґРёС‚РµР»СЊСЃРєРѕРµ СЃРѕР±СЂР°РЅРёРµ, РєРѕС‚РѕСЂРѕРµ СЃРѕСЃС‚РѕРёС‚СЃСЏ РІ РїСЏС‚РЅРёС†Сѓ РІ 18:00 РІ Р°РєС‚РѕРІРѕРј Р·Р°Р»Рµ."/>
+            <column name="author_id" valueNumeric="1"/>
+            <column name="priority" value="NORMAL"/>
+            <column name="created_at" valueDate="2024-09-16T09:00:00"/>
+            <column name="is_published" valueBoolean="true"/>
+            <column name="is_pinned" valueBoolean="true"/>
+        </insert>
+        <insert tableName="announcements">
+            <column name="id" valueNumeric="2"/>
+            <column name="title" value="РР·РјРµРЅРµРЅРёРµ РІ СЂР°СЃРїРёСЃР°РЅРёРё"/>
+            <column name="content" value="Р’ СЃРІСЏР·Рё СЃ РїСЂРѕРІРµРґРµРЅРёРµРј РѕР»РёРјРїРёР°РґС‹, СѓСЂРѕРєРё РІРѕ РІС‚РѕСЂРЅРёРє Р±СѓРґСѓС‚ СЃРѕРєСЂР°С‰РµРЅС‹ РґРѕ 30 РјРёРЅСѓС‚."/>
+            <column name="author_id" valueNumeric="2"/>
+            <column name="target_group_id" valueNumeric="1"/>
+            <column name="priority" value="IMPORTANT"/>
+            <column name="created_at" valueDate="2024-09-17T08:00:00"/>
+            <column name="is_published" valueBoolean="true"/>
+        </insert>
+        <insert tableName="announcements">
+            <column name="id" valueNumeric="3"/>
+            <column name="title" value="РљРѕРЅРєСѓСЂСЃ РїСЂРѕРµРєС‚РЅС‹С… СЂР°Р±РѕС‚"/>
+            <column name="content" value="РћР±СЉСЏРІР»СЏРµС‚СЃСЏ РїСЂРёС‘Рј Р·Р°СЏРІРѕРє РЅР° СѓС‡Р°СЃС‚РёРµ РІ РєРѕРЅРєСѓСЂСЃРµ РїСЂРѕРµРєС‚РЅС‹С… СЂР°Р±РѕС‚. РџРѕРґСЂРѕР±РЅРѕСЃС‚Рё Сѓ РєР»Р°СЃСЃРЅРѕРіРѕ СЂСѓРєРѕРІРѕРґРёС‚РµР»СЏ."/>
+            <column name="author_id" valueNumeric="5"/>
+            <column name="priority" value="NORMAL"/>
+            <column name="created_at" valueDate="2024-09-18T10:00:00"/>
+            <column name="is_published" valueBoolean="true"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-013-announcement-reads" author="eduhab">
+        <insert tableName="announcement_reads">
+            <column name="id" valueNumeric="1"/>
+            <column name="announcement_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="read_at" valueDate="2024-09-16T12:00:00"/>
+        </insert>
+        <insert tableName="announcement_reads">
+            <column name="id" valueNumeric="2"/>
+            <column name="announcement_id" valueNumeric="1"/>
+            <column name="student_id" valueNumeric="2"/>
+            <column name="read_at" valueDate="2024-09-16T12:30:00"/>
+        </insert>
+        <insert tableName="announcement_reads">
+            <column name="id" valueNumeric="3"/>
+            <column name="announcement_id" valueNumeric="2"/>
+            <column name="student_id" valueNumeric="1"/>
+            <column name="read_at" valueDate="2024-09-17T08:30:00"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="seed-014-user-settings" author="eduhab">
+        <insert tableName="user_settings">
+            <column name="user_id" valueNumeric="20"/>
+        </insert>
+        <insert tableName="user_settings">
+            <column name="user_id" valueNumeric="21"/>
+        </insert>
+        <insert tableName="user_settings">
+            <column name="user_id" valueNumeric="22"/>
+        </insert>
+        <insert tableName="user_settings">
+            <column name="user_id" valueNumeric="40"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>
